@@ -1,0 +1,175 @@
+/* =========================
+   Estilo Global
+========================= */
+body {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  background-color: #daebef;
+  color: #5a1de8;
+  line-height: 1.6;
+  font-size: 1.2rem; /* base más legible con Bootstrap */
+}
+
+/* =========================
+   Header
+========================= */
+header {
+  background-color: #065f46;
+}
+
+header .nav-link {
+  color: #9ee382;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+header .nav-link:hover,
+header .nav-link.active {
+  color: #22c55e;
+  text-decoration: underline;
+}
+
+/* =========================
+   Hero
+========================= */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url("../img/recrea.jpg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.hero .btn {
+  border-radius: 25px;
+  padding: 0.75rem 2rem;
+  font-size: 1.25rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   Secciones
+========================= */
+section {
+  padding: 4rem 2rem;
+}
+
+/* =========================
+   Cards de Servicios
+========================= */
+.card {
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.card img {
+  border-radius: 10px 10px 0 0;
+  object-fit: cover;
+  height: 230px;
+}
+
+/* =========================
+   Tabla de Servicios
+========================= */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #065f46;
+  color: white;
+}
+
+.table tbody tr:hover {
+  background-color: #d1fae5;
+  transition: 0.3s;
+}
+
+/* =========================
+   Contacto
+========================= */
+.contact-form input,
+.contact-form textarea {
+  border-radius: 6px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 5px #6ee7b7;
+}
+
+.contact-form .btn {
+  border-radius: 25px;
+  background-color: #22c55e;
+  transition: 0.3s;
+}
+
+.contact-form .btn:hover {
+  background-color: #16a34a;
+}
+
+/* =========================
+   Multimedia
+========================= */
+.multimedia img,
+.multimedia video {
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  width: 100%;
+  height: auto;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+  background-color: #065f46;
+  color: white;
+}
+
+footer a {
+  color: #a7f3d0;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   Responsive (Bootstrap ya maneja la mayoría)
+========================= */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  .card img {
+    height: 200px;
+  }
+}
